@@ -25,7 +25,7 @@ versioned together in [DX-AllSuite](https://github.com/DEEPX-AI/dx-all-suite).
 | **OS** | Linux (Windows via WSL2) |
 | **Python** | 3.8–3.14 |
 | **DX-RT** | v3.5.0+, built with `USE_ORT=ON` — only to run NPU profiles (`c-lite`, `q-lite`, `q-pro`) |
-| **DX-COM** | v2.5.0+ — only for `dxmz compile` (x86_64 host only) |
+| **DX-COM** | v2.5.1+ — only for `dxmz compile` (x86_64 host only) |
 | **GPU** (optional) | NVIDIA GPU with CUDA 12.2 for GPU inference |
 
 The `onnx` profile needs neither DX-RT nor DX-COM.
